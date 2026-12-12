@@ -556,7 +556,7 @@
       lockHint.textContent = "ছেড়ে দিলে হবে না, পুরোটা ধরে রাখো 🥺";
     }
 
-    fingerBtn.addEventListener("pointerdown", startHold);
+    fingerBtn.addEventListener("click", () => { unlocked = true; lockHint.textContent = "আনলক হয়েছে! 💕"; lockCard.style.display = "none"; journeyCard.style.display = "block"; renderStep(); });
     window.addEventListener("pointerup", stopHold);
     window.addEventListener("pointercancel", stopHold);
 
